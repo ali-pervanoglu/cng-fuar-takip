@@ -1,6 +1,6 @@
 {
   "meta": {
-    "uretim_ts": "2026-12-03T09:22:40.012802+00:00",
+    "uretim_ts": "2026-12-03T09:26:04.729317+00:00",
     "gercek_benzersiz_kisi": 188547,
     "kisi_tablosu": {
       "kisi": 184068,
@@ -147,7 +147,7 @@
       "mev": "D",
       "em": "D",
       "sms": "W",
-      "kayit": 32627,
+      "kayit": 32602,
       "gonder": "45.276 gönder — gov. domainleri ve sahte emailler temizlendi",
       "pct": 83,
       "guncelleme_ts": "2026-12-03T12:15:52.456325+03:00",
@@ -171,7 +171,7 @@
       "mev": "D",
       "em": "D",
       "sms": "D",
-      "kayit": 3470,
+      "kayit": 3429,
       "gonder": "4.516 YİZ kaydı — 2.558 kişiye SMS + Email, 1.958 kişiye sadece Email",
       "pct": 100,
       "guncelleme_ts": "2026-12-03T12:15:52.456325+03:00",
@@ -1113,7 +1113,7 @@
       "mev": "W",
       "em": "W",
       "sms": "W",
-      "kayit": 33135,
+      "kayit": 33110,
       "gonder": "",
       "pct": 33,
       "guncelleme_ts": "2026-12-03T12:15:52.456325+03:00",
@@ -1137,7 +1137,7 @@
       "mev": "W",
       "em": "W",
       "sms": "W",
-      "kayit": 3470,
+      "kayit": 3429,
       "gonder": "",
       "pct": 33,
       "guncelleme_ts": "2026-12-03T12:15:52.456325+03:00",
