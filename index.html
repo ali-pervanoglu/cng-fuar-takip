@@ -149,7 +149,7 @@ h1{font-size:28px;font-weight:600;letter-spacing:-0.02em;line-height:1.2;color:#
   <div class="stats" id="statsMarketing">
     <div class="stat"><div class="stat-label">Toplam Fuar</div><div class="stat-val" data-kpi="aktif_fuar">—</div><div class="stat-sub">tüm dönemler dahil</div></div>
     <div class="stat"><div class="stat-label">Toplam Kayıt</div><div class="stat-val" data-kpi="toplam_kisi">—</div><div class="stat-sub">tüm kampanya listeleri toplamı</div></div>
-    <div class="stat"><div class="stat-label">Toplam Benzersiz Kişi</div><div class="stat-val" data-kpi="benzersiz_toplam">—</div><div class="stat-sub" id="benzersizSub">kişi bazlı dedup (e-posta + isim + telefon) — tüm kampanya tabloları</div></div>
+    <div class="stat"><div class="stat-label">Kişi ve Şirket Adresi</div><div class="stat-val" data-kpi="benzersiz_toplam">—</div><div class="stat-sub" id="benzersizSub">kişi tablosu (kisi_master), tüm kaynaklar</div></div>
     <div class="stat"><div class="stat-label">Email Hazır</div><div class="stat-val" data-kpi="email_hazir">—</div><div class="stat-sub">gönder listesi</div></div>
     <div class="stat"><div class="stat-label">SMS Hazır</div><div class="stat-val" data-kpi="sms_hazir">—</div><div class="stat-sub">TR + Yurt Dışı</div></div>
     <div class="stat"><div class="stat-label">Kampanya Tamamlanma</div><div class="stat-val" data-kpi="kampanya_tamamlanma">—</div><div class="stat-sub">segment ortalaması</div></div>
@@ -591,9 +591,8 @@ function buildDonemPanel(g, d){
 function boot(data){
   STATE.groups = buildGroups(data.fuarlar || []);
   var mkpi = computeMarketingKPI(STATE.groups);
-  // Gerçek benzersiz kişi sayısı artık ETL'de tüm Kampanya tablolarının
-  // email bazlı dedup'ıyla hesaplanıp data.json'a yazılıyor — tahmini
-  // (Kampanya+organik_geldi) hesaptan çok daha güvenilir, o varsa onu kullan.
+  // Üst sayı = kisi_master toplamı (kişi + şirket adresi), ETL'de data.json'a yazılır (kullanıcı kararı 28.12.2026:
+  // sunum, rapor ve dashboard tek kaynaktan tek rakam).
   var gercekBenzersiz = data.meta && typeof data.meta.gercek_benzersiz_kisi === "number" ? data.meta.gercek_benzersiz_kisi : null;
   if (gercekBenzersiz !== null) mkpi.benzersiz_toplam = gercekBenzersiz;
   renderKPI(mkpi);
@@ -603,8 +602,7 @@ function boot(data){
   if (kt && typeof kt.kisi === "number" && sub) {
     var fmt = function(n){ return n.toLocaleString("tr-TR"); };
     var tarih = kt.guncelleme ? new Date(kt.guncelleme).toLocaleDateString("tr-TR") : "—";
-    sub.textContent = "kampanya kapsamı, kişi bazlı dedup · Kişi tablosu (tüm kaynaklar): " + fmt(kt.kisi) +
-      " kişi + " + fmt(kt.genel_kutu) + " şirket kutusu (" + tarih + ")";
+    sub.textContent = fmt(kt.kisi) + " kişi + " + fmt(kt.genel_kutu) + " şirket adresi (info@ vb.) · kişi tablosu, " + tarih;
   }
   renderKPI2(computeFuarKPI(STATE.groups));
   renderUpcoming(STATE.groups);

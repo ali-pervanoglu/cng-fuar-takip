@@ -439,9 +439,15 @@ def main() -> None:
 
         rows = enrich_kpi_rows(conn, rows)
 
-        gercek_benzersiz = compute_unique_person_count(conn)
+        # Üst sayı = kisi_master toplamı (kişi + şirket adresi). Kullanıcı kararı 28.12.2026: sunum, rapor ve
+        # dashboard tek kaynaktan tek rakam göstersin; şirket adresleri (info@ vb.) de eşleşmeye katılır
+        # (aynı alan adından kişi adıyla kayıt olan güçlü eşleşir). Bağlam belgesi: 'VERİTABANI BÜYÜKLÜĞÜ /
+        # KİŞİ SAYISI — STANDART TANIM'. Eski kampanya tablosu tekilleştirmesi (compute_unique_person_count)
+        # üst sayıda artık kullanılmaz.
+        kt = kisi_tablosu_ozet(conn)
+        gercek_benzersiz = (kt["kisi"] + kt["genel_kutu"]) if kt else None
 
-        payload = build_json_payload(rows, gercek_benzersiz, kisi_tablosu_ozet(conn))
+        payload = build_json_payload(rows, gercek_benzersiz, kt)
         changed = write_json(payload, DATA_JSON_PATH, dry_run=args.dry_run)
 
         if changed:
