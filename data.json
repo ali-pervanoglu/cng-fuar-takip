@@ -1,6 +1,6 @@
 {
   "meta": {
-    "uretim_ts": "2026-12-31T08:56:04.798667+00:00",
+    "uretim_ts": "2026-12-31T09:06:04.590592+00:00",
     "gercek_benzersiz_kisi": 201256,
     "kisi_tablosu": {
       "kisi": 187031,
@@ -24,10 +24,11 @@
       "kayit": 1260,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "turkkompozit_2024_fuar",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -48,10 +49,11 @@
       "kayit": 475,
       "gonder": "MX + MEV bekleniyor",
       "pct": 33,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "aysad_uye",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "TUM_TABLO",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -72,10 +74,11 @@
       "kayit": 19194,
       "gonder": "11.138 gönder",
       "pct": 100,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "aysaf_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "TABLO_KESITI",
       "kpi": {
         "email_gonder": 11138,
         "sms_gonder": 12338
@@ -96,10 +99,11 @@
       "kayit": 4565,
       "gonder": "2.867 gönder",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "aysaf_yurtdisi",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "TUM_TABLO",
       "kpi": {
         "email_gonder": 2867,
         "sms_gonder": 0
@@ -124,6 +128,7 @@
       "kaynak_tablo": "v_aysaf_2026_kpi_ozet",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "KPI_TOPLAM_KAYIT",
       "kpi": {
         "donusum_pct": 42.3,
         "sicak_lead": 377,
@@ -150,10 +155,11 @@
       "kayit": 41338,
       "gonder": "41.338 YDZ kişi = Haziran 2026 öncesi kampanya listesi (paintistanbul_ziyaretci; GÖNDER 32.601 + İHTİYATLI 8.737; Invalid/GÖNDERME hariç, listedeki toplam 48.948). E-posta gönderilen 41.338 (Invalid hariç hepsi). SMS yok (YDZ). 27.12.2026 düzeltme: 26.12'de kart v_paint_ziyaretci_kisi'ye bağlanmıştı, 2026 fuarına gelen/kayıt olanlar da sayılıyordu (önceki değerler kayıt 49.497, e-posta 45.276, SMS 0); fuar sonrası kişiler 2028 kartında.",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "GONDERILEBILIR",
       "kpi": {
         "email_gonder": 41338,
         "sms_gonder": 0
@@ -174,10 +180,11 @@
       "kayit": 4464,
       "gonder": "4.465 YİZ kişi = Haziran 2026 öncesi kampanya listesi (paintistanbul_ziyaretci; GÖNDER 3.429 + İHTİYATLI 1.036; Invalid/GÖNDERME hariç, listedeki toplam 4.854). E-posta gönderilen 4.465 (Invalid hariç hepsi). SMS 2.752 (sms_gonderildi=EVET). 27.12.2026 düzeltme: 26.12'de kart v_paint_ziyaretci_kisi'ye bağlanmıştı, 2026 fuarına gelen/kayıt olanlar da sayılıyordu (önceki değerler kayıt 10.121, e-posta 4.859, SMS 2.558); fuar sonrası kişiler 2028 kartında.",
       "pct": 100,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "GONDERILEBILIR",
       "kpi": {
         "email_gonder": 4465,
         "sms_gonder": 2752
@@ -198,10 +205,11 @@
       "kayit": 283,
       "gonder": "MX + MEV bekleniyor",
       "pct": 33,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_ydp",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "TUM_TABLO",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -226,6 +234,7 @@
       "kaynak_tablo": "v_paintistanbul_2026_kpi_ozet",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "KPI_TOPLAM_KAYIT",
       "kpi": {
         "donusum_pct": 66.1,
         "sicak_lead": 728,
@@ -252,10 +261,11 @@
       "kayit": 1552,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "proses_sempozyumu_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "GONDERILEBILIR",
       "kpi": {
         "email_gonder": 1552,
         "sms_gonder": 0
@@ -276,10 +286,11 @@
       "kayit": 56,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "proses_sempozyumu_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "GONDERILEBILIR",
       "kpi": {
         "email_gonder": 57,
         "sms_gonder": 0
@@ -300,10 +311,11 @@
       "kayit": 922,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "turkkompozit_ydp",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "TUM_TABLO",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -324,10 +336,11 @@
       "kayit": 1418,
       "gonder": "",
       "pct": 100,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "turkkompozit_2026_fuar",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -348,10 +361,11 @@
       "kayit": 287,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "turkkompozit_2026_fuar",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -372,10 +386,11 @@
       "kayit": 42398,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "turkkompozit_ydz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "TABLO_KESITI",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -396,10 +411,11 @@
       "kayit": 1422,
       "gonder": "Önceki 841 kayıt: Email ve SMS yapıldı. Yeni 339 kayıt (01.10.2026, MEV Valid): gönderim teyidi bekleniyor. Catch-all/Unknown: 25 pilot sonrası karar.",
       "pct": 100,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "turkkompozit_2026_fuar",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -420,10 +436,11 @@
       "kayit": 28,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "turkkompozit_2026_fuar",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -444,10 +461,11 @@
       "kayit": 1358,
       "gonder": "",
       "pct": 100,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "saha_automechanika_big5_2026_fuar",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "TÜRKKOMPOZİT",
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 3741,
         "sms_gonder": 0
@@ -468,10 +486,11 @@
       "kayit": 2403,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "saha_automechanika_big5_2026_fuar",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "TÜRKKOMPOZİT",
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -492,10 +511,11 @@
       "kayit": 234,
       "gonder": "MX doğrulandı — 200 GÖNDER, 1 RED (no_mx), 33 email boş",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_ydp",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PUEXPO & FOAM EURASIA",
+      "sayim_turu": "TUM_TABLO",
       "kpi": {
         "email_gonder": 200,
         "sms_gonder": 0
@@ -516,10 +536,11 @@
       "kayit": 2064,
       "gonder": "",
       "pct": 100,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_foam_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 2064,
         "sms_gonder": 0
@@ -540,10 +561,11 @@
       "kayit": 421,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_foam_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 421,
         "sms_gonder": 0
@@ -564,10 +586,11 @@
       "kayit": 41,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_foam_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 41,
         "sms_gonder": 0
@@ -588,10 +611,11 @@
       "kayit": 4369,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_foam_4lu_fuar",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PUEXPO & FOAM EURASIA",
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 4371,
         "sms_gonder": 0
@@ -612,10 +636,11 @@
       "kayit": 9018,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_foam_2026_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -636,10 +661,11 @@
       "kayit": 25673,
       "gonder": "17.879 gönder",
       "pct": 100,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "aysaf_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "TUM_TABLO",
       "kpi": {
         "email_gonder": 17879,
         "sms_gonder": 12361
@@ -660,10 +686,11 @@
       "kayit": 4565,
       "gonder": "3.900 gönder",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "aysaf_yurtdisi",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "TUM_TABLO",
       "kpi": {
         "email_gonder": 3900,
         "sms_gonder": 0
@@ -684,10 +711,11 @@
       "kayit": 2006,
       "gonder": "2.006 gönder",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "aysaf_musavir_2026",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 2006,
         "sms_gonder": 0
@@ -708,10 +736,11 @@
       "kayit": 25,
       "gonder": "",
       "pct": 100,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_foam_yik",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "GONDERILEBILIR",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -732,10 +761,11 @@
       "kayit": 737,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_foam_2026_capraz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PUEXPO & FOAM EURASIA",
+      "sayim_turu": "KAPSAM_MEV_ONCESI_CRM",
       "kpi": {
         "email_gonder": 683,
         "sms_gonder": 0
@@ -756,10 +786,11 @@
       "kayit": 18148,
       "gonder": "",
       "pct": 100,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_foam_eski_liste",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 12448,
         "sms_gonder": 1074
@@ -780,10 +811,11 @@
       "kayit": 248,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_foam_eski_liste",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 160,
         "sms_gonder": 0
@@ -804,10 +836,11 @@
       "kayit": 364,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "puexpo_foam_2026_capraz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PUEXPO & FOAM EURASIA",
+      "sayim_turu": "GONDERILEBILIR",
       "kpi": {
         "email_gonder": 325,
         "sms_gonder": 0
@@ -828,10 +861,11 @@
       "kayit": 4654,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PAINT İSTANBUL KONGRESİ",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 4376,
         "sms_gonder": 0
@@ -852,10 +886,11 @@
       "kayit": 1587,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PAINT İSTANBUL KONGRESİ",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 1843,
         "sms_gonder": 0
@@ -876,10 +911,11 @@
       "kayit": 1270,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PAINT İSTANBUL KONGRESİ",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 1233,
         "sms_gonder": 0
@@ -900,10 +936,11 @@
       "kayit": 782,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PAINT İSTANBUL KONGRESİ",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 766,
         "sms_gonder": 0
@@ -924,10 +961,11 @@
       "kayit": 549,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PAINT İSTANBUL KONGRESİ",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 511,
         "sms_gonder": 0
@@ -948,10 +986,11 @@
       "kayit": 10,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PAINT İSTANBUL KONGRESİ",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 8,
         "sms_gonder": 0
@@ -972,10 +1011,11 @@
       "kayit": 368,
       "gonder": "",
       "pct": 67,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PAINT İSTANBUL KONGRESİ",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 351,
         "sms_gonder": 0
@@ -996,10 +1036,11 @@
       "kayit": 274,
       "gonder": "",
       "pct": 67,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PAINT İSTANBUL KONGRESİ",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 266,
         "sms_gonder": 0
@@ -1020,10 +1061,11 @@
       "kayit": 4274,
       "gonder": "",
       "pct": 67,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "chemex_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_GONDER",
       "kpi": {
         "email_gonder": 4274,
         "sms_gonder": 3748
@@ -1044,10 +1086,11 @@
       "kayit": 1454,
       "gonder": "",
       "pct": 67,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "chemex_ziyaretci",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "YALNIZ_IHTIYATLI",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -1068,10 +1111,11 @@
       "kayit": 144,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "lubricants_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "EURASIAN LUBRICANTS SHOW",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 131,
         "sms_gonder": 0
@@ -1092,10 +1136,11 @@
       "kayit": 704,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "lubricants_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "EURASIAN LUBRICANTS SHOW",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 704,
         "sms_gonder": 0
@@ -1116,10 +1161,11 @@
       "kayit": 162,
       "gonder": "",
       "pct": 83,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "lubricants_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "EURASIAN LUBRICANTS SHOW",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 154,
         "sms_gonder": 0
@@ -1140,10 +1186,11 @@
       "kayit": 127,
       "gonder": "",
       "pct": 67,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "lubricants_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "EURASIAN LUBRICANTS SHOW",
+      "sayim_turu": "GONDERILEBILIR_CRM",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -1164,10 +1211,11 @@
       "kayit": 219,
       "gonder": "",
       "pct": 50,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "phci_2027_havuz",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": "PHCI EURASIA",
+      "sayim_turu": "KAPSAM_MEV_ONCESI",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -1188,10 +1236,11 @@
       "kayit": 49996,
       "gonder": "",
       "pct": 33,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "v_paint_ziyaretci_kisi",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "KAPSAM_MEV_ONCESI",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -1212,10 +1261,11 @@
       "kayit": 10016,
       "gonder": "",
       "pct": 33,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "v_paint_ziyaretci_kisi",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "KAPSAM_MEV_ONCESI",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
@@ -1236,10 +1286,11 @@
       "kayit": 283,
       "gonder": "",
       "pct": 33,
-      "guncelleme_ts": "2026-12-31T11:45:52.942764+03:00",
+      "guncelleme_ts": "2026-12-31T11:55:52.915150+03:00",
       "kaynak_tablo": "paintistanbul_ydp",
       "veri_kaynagi_tipi": null,
       "hedef_fuar": null,
+      "sayim_turu": "TUM_TABLO",
       "kpi": {
         "email_gonder": 0,
         "sms_gonder": 0
